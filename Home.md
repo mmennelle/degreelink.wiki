@@ -61,13 +61,6 @@ Advisor authentication system details:
 - Database schema
 - Session management
 
-### **[PRODUCTION_BACKDOOR.md](PRODUCTION_BACKDOOR.md)**
-Temporary authentication for pre-SMTP deployment:
-- Backdoor code: `089292`
-- How it works and security considerations
-- When and how to remove it
-- SMTP configuration checklist
-
 ### **[admin-auth-and-sessions.md](admin-auth-and-sessions.md)**
 Admin token and plan session authentication:
 - Admin API token usage
@@ -102,28 +95,6 @@ Category vs group-level constraint scoping:
 - Group name filtering
 - Subject code filtering
 - Evaluation logic
-
----
-
-## Sample Data
-
-### **[equic-csvs/](equic-csvs/)**
-Sample CSV files and templates:
-- DCC and UNO course catalogs
-- Sample equivalencies
-- Program requirement examples
-- Constraint examples
-
----
-
-## Archive
-
-Historical documentation (see `archive/` directory):
-- Migration documentation
-- Implementation change records
-- Old UI components
-- Legacy CSV guides
-- Past system updates
 
 ---
 
