@@ -5,7 +5,7 @@
 
 **Last Updated:** November 25, 2025
 
-This directory contains all technical documentation for the Course Equivalency and Transfer Planning System.
+This directory contains all technical documentation for Degree Link. A Course Equivalency and Transfer Planning System.
 
 ---
 
@@ -24,6 +24,16 @@ Complete technical overview:
 ---
 
 ## User Documentation
+
+### [Student Guide](STUDENT_GUIDE.md)
+Complete guide for students using the system:
+- Creating and managing degree plans
+- Adding courses and tracking progress
+- Understanding prerequisites and constraints
+- Working with course equivalencies
+- Saving and sharing plans with advisors
+- Downloading and printing plans
+- Troubleshooting common issues
 
 ### [Advisor Guide](ADVISOR_GUIDE.md)
 High-level guide for academic advisors:
@@ -97,7 +107,34 @@ Category vs group-level constraint scoping:
 - Evaluation logic
 
 ---
+
+## Sample Data
+
+### [Sample CSV Files](equic-csvs/)
+Sample CSV files and templates:
+- DCC and UNO course catalogs
+- Sample equivalencies
+- Program requirement examples
+- Constraint examples
+
+---
+
+## Archive
+
+Historical documentation (see `archive/` directory):
+- Migration documentation
+- Implementation change records
+- Old UI components
+- Legacy CSV guides
+- Past system updates
+
+---
+
 ## Quick Reference
+
+**For students:**
+- Start with [Student Guide](STUDENT_GUIDE.md)
+- Learn how to create plans, add courses, and track progress
 
 **For advisors uploading data:**
 - Start with [Advisor Guide](ADVISOR_GUIDE.md)
